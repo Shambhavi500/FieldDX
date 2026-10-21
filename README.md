@@ -501,7 +501,6 @@ scripts/         build_area.py, ftw_global.py, ftw_fields.py, export_s2.py, fetc
 docs/            brand/ (logo, banner, triage graphic), screenshots/,
                  DESIGN.md (the visual language), idea.md (the concept, the hypothesis table and the reasoning behind it)
 devpost/         scope.md, prd.md, spec.md: the hackathon planning docs from the Devpost Learn skills
-.agents/skills/  the Devpost Learn skill pack (1-start to 6-ship)
 ```
 
 </details>

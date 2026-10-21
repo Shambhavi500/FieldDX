@@ -39,7 +39,9 @@ data/areas/*/raw/ftw_*/inference_*
 data/areas/*/build.log
 data/areas/*/build.json
 
-# copies of the skill pack the installer makes for other agents (.agents/skills is the one in git)
+# AI tooling skill packs and the copies their installer makes
+.agents/
+skills-lock.json
 agent/
 data/skills/
 
