@@ -45,5 +45,3 @@ skills-lock.json
 agent/
 data/skills/
 
-# local agent settings and test accounts
-.claude/
